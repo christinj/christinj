@@ -22,4 +22,4 @@ Full-stack software engineer and AI/ML practitioner based in Kerala, India. I fo
 ---
 
 #### Connect
-[Website](https://www.christinjoseph.in) · [Munnottu AI](https://munnottu.com) · [LinkedIn](https://linkedin.com/in/christin-joseph-c) · [X (Twitter)](https://x.com/chrisc_joseph)
+[Website](https://www.christinjoseph.in) · [Munnottu AI](https://munnottu.com) 
